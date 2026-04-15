@@ -1,0 +1,42 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente de prueba para mi API</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .container { display: flex; gap: 30px; flex-wrap: wrap; }
+        .form-box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; }
+        input, button { display: block; width: 90%; margin-bottom: 10px; padding: 8px; }
+        button { background-color: #007bff; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        button:hover { background-color: #0056b3; }
+        #mensajeRegistro, #mensajeLogin { margin-top: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Cliente de prueba para mi Servicio Web</h1>
+    <div class="container">
+        <!-- Formulario de Registro -->
+        <div class="form-box">
+            <h2>Registro de Usuario</h2>
+            <input type="text" id="regUsuario" placeholder="Nombre de usuario">
+            <input type="password" id="regPassword" placeholder="Contraseña">
+            <button onclick="registrar()">Registrarse</button>
+            <div id="mensajeRegistro"></div>
+        </div>
+
+        <!-- Formulario de Login -->
+        <div class="form-box">
+            <h2>Inicio de Sesión</h2>
+            <input type="text" id="loginUsuario" placeholder="Nombre de usuario">
+            <input type="password" id="loginPassword" placeholder="Contraseña">
+            <button onclick="iniciarSesion()">Iniciar Sesión</button>
+            <div id="mensajeLogin"></div>
+        </div>
+    </div>
+
+    <script src="registro.js"></script>
+</body>
+</html>
